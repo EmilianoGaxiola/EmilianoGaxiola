@@ -14,8 +14,8 @@ Retos de reclutamiento de UNAM Motorsports. Un ESP32 detecta cuando los dos sens
 
 `Python` `pandas` `SciPy` `ESP32` `C++`
 
-### Red neuronal para el cubo Rubik (en curso)
-Una red hecha desde cero para aprender a armar el cubo. Ya calcula sus salidas, y lo que sigue es programar el entrenamiento. Todavía no está publicada aquí.
+### Red neuronal para el cubo Rubik 2×2 (en construcción)
+Una red hecha desde cero en Python para aprender a armar un cubo de 2×2. Ya calcula sus salidas y tiene un simulador 3D. Falta entrenarla, así que todavía no arma el cubo. [Ver el código](https://github.com/EmilianoGaxiola/red-neuronal-cubo-2x2).
 
 ### Blindy
 App en Flutter para cotizar persianas, que publiqué en Google Play y App Store. El código es privado.
