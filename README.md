@@ -1,6 +1,6 @@
 # Hola, soy Emiliano Gaxiola
 
-Estudio en la Facultad de Ingeniería de la UNAM y desarrollo software. Me interesa la inteligencia artificial aplicada: agentes que usan herramientas, búsqueda semántica y redes neuronales construidas desde cero.
+Estudio Ingeniería en Computación en la Facultad de Ingeniería de la UNAM y desarrollo software. Me interesa la inteligencia artificial aplicada: agentes que usan herramientas, búsqueda semántica y redes neuronales construidas desde cero.
 
 ## Proyectos
 
@@ -28,4 +28,4 @@ App en Flutter para cotizar persianas, que publiqué en Google Play y App Store.
 
 ---
 
-**In English:** Engineering student at UNAM and software developer, focused on applied AI. The projects above cover an LLM sales agent with tool calling and semantic search, and telemetry analysis for Formula SAE.
+**In English:** Computer Engineering student at UNAM and software developer, focused on applied AI. The projects above cover an LLM sales agent with tool calling and semantic search, and telemetry analysis for Formula SAE.
